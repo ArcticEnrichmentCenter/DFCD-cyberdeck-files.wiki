@@ -6,3 +6,24 @@ The assembled screen frame can then be placed over chassis. Then guiderods are i
 The cable chain can then be screwed down to the screen frame.
 <img width="2554" height="1362" alt="Aseembled screen frame" src="https://github.com/user-attachments/assets/770290a4-d234-4f8a-9a68-f7d5eb179029" />
 Now the completed base with sliding mechanism lets us continue assembly to the screen frame. The assembly begins with screwing together the two halves.
+
+The assembled screen frame will now recieve the surrounding buttons. This process starts by installing a tactile 12 x 12 switch into each button.
+
+The buttons can then be placed in the screen .
+
+The buttons are then held in place with the button retainers. 
+
+The LCD screen itself is now inserted to the frame, and clamped down.
+
+There is also a two posion sliding swich that is inserted from the front of the frame, with the switch cover mounted with a sets screw.
+
+The flip ut antenna is also installed from the front with a long screw and spring.
+
+The antenna release switch is inserted from the front, and then then held in place from the rear side.
+
+A spring sourced from a ballpoint pen will lets the antenna release stay in the locked position by default.
+
+The completed screen unit can now be placed on the screen base, and cables connected.
+
+With the cables connected, can the frame be screwed down in place.
+
