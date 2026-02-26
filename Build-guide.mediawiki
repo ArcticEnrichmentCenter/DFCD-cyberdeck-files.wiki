@@ -1,5 +1,5 @@
 First, the chassis has to be assembled, and we start with the upper chasssis, where the linear bearings are inserted in its holders, that are then inserted in the upper chassis sections.
-<img width="2554" height="1362" alt="Upper frame 1" src="https://github.com/user-attachments/assets/8f1cea5b-17fd-45a7-b122-83615f786a78" />
+<img width="800" height="1362" alt="Upper frame 1" src="https://github.com/user-attachments/assets/8f1cea5b-17fd-45a7-b122-83615f786a78" />
 The screen release switch is mounted, the pin is made by cutting a screw or threaded rod.
 <img width="2554" height="1362" alt="upperframe 7" src="https://github.com/user-attachments/assets/21c684ae-3ef5-483c-aa19-7ee88e3b4afe" />
 A spring must be sourced from a ballpen and inserted into the screen release switch
